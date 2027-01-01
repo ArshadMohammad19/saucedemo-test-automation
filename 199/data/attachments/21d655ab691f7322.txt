@@ -1,0 +1,2 @@
+2027-01-01 09:18:54 | INFO     | utils.api_client | GET https://jsonplaceholder.typicode.com/users | params=None
+2027-01-01 09:18:54 | INFO     | utils.api_client | Response https://jsonplaceholder.typicode.com/users | status=200
